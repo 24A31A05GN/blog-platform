@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Modern Blog Platform">
+<meta name="keywords" content="Blog, Articles, Technology, Education">
+<meta name="author" content="Revathi">
+
+<title>Blog Platform CMS</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>📝 Blog Platform CMS</h1>
+
+<div class="nav-controls">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search posts...">
+
+<button onclick="showRegister()">
+Register
+</button>
+
+<button onclick="showLogin()">
+Login
+</button>
+
+<button onclick="logout()">
+Logout
+</button>
+
+</div>
+
+</header>
+
+<div id="userDisplay"></div>
+
+<section id="registerSection" class="card">
+
+<h2>Register</h2>
+
+<input
+type="text"
+id="registerUsername"
+placeholder="Username">
+
+<input
+type="password"
+id="registerPassword"
+placeholder="Password">
+
+<button onclick="register()">
+Register
+</button>
+
+</section>
+
+<section
+id="loginSection"
+class="card hidden">
+
+<h2>Login</h2>
+
+<input
+type="text"
+id="loginUsername"
+placeholder="Username">
+
+<input
+type="password"
+id="loginPassword"
+placeholder="Password">
+
+<button onclick="login()">
+Login
+</button>
+
+</section>
+
+<section
+id="postSection"
+class="card">
+
+<h2>Create Blog Post</h2>
+
+<input
+type="text"
+id="postTitle"
+placeholder="Post Title">
+
+<input
+type="text"
+id="postCategory"
+placeholder="Category">
+
+<input
+type="text"
+id="postTags"
+placeholder="Tags (comma separated)">
+
+<div
+id="editor"
+contenteditable="true">
+
+Write your article here...
+
+</div>
+
+<button onclick="createPost()">
+Publish Post
+</button>
+
+</section>
+
+<h2>All Blog Posts</h2>
+
+<div id="postsContainer"></div>
+
+<footer>
+
+<p>
+© 2026 Blog Platform |
+Created By Revathi
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
